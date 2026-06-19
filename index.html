@@ -117,6 +117,8 @@ a{color:inherit}
 .rates{font-family:"JetBrains Mono",monospace;margin-top:18px;padding:16px 18px;background:var(--volcanic-sand);border:1px solid var(--line);border-radius:12px;font-size:11px;color:var(--ink-soft);letter-spacing:.08em;line-height:1.8;font-weight:500;text-transform:uppercase;font-variant-numeric:tabular-nums}
 .rates-h{color:var(--ink);font-weight:700;margin-bottom:4px}
 
+.disclaimer{font-family:"JetBrains Mono",monospace;margin-top:16px;font-size:10.5px;line-height:1.7;color:var(--aside);letter-spacing:.03em}
+
 .ftr{font-family:"JetBrains Mono",monospace;text-align:center;margin-top:32px;padding:16px;font-size:11px;color:var(--aside);letter-spacing:.16em;font-weight:500;text-transform:uppercase}
 
 /* Sticky outputs on wide screens */
@@ -168,8 +170,8 @@ a{color:inherit}
         <div class="grp-h"><span class="grp-n">01</span> Eligibility</div>
 
         <div class="sld">
-          <div class="sld-hd"><span class="sld-l">Active patients in panel</span><span class="sld-v" id="pv">100,000</span></div>
-          <input type="range" id="p" min="100" max="100000" step="100" value="100000" aria-label="Active patients in panel">
+          <div class="sld-hd"><span class="sld-l">Active patients in panel</span><span class="sld-v" id="pv">5,000</span></div>
+          <input type="range" id="p" min="100" max="100000" step="100" value="5000" aria-label="Active patients in panel">
         </div>
 
         <div class="sld">
@@ -212,12 +214,12 @@ a{color:inherit}
           <label class="chk on" id="chk-rpm">
             <input type="checkbox" id="rpm" checked>
             <span class="chk-box"><svg viewBox="0 0 24 24" fill="none"><path d="M5 12l4 4L19 7" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-            <span class="chk-txt"><span class="chk-name">RPM</span><span class="chk-sub">Remote Patient Monitoring</span></span>
+            <span class="chk-txt"><span class="chk-name">RPM / RTM</span><span class="chk-sub">Remote Monitoring</span></span>
           </label>
           <label class="chk on" id="chk-ccm">
             <input type="checkbox" id="ccm" checked>
             <span class="chk-box"><svg viewBox="0 0 24 24" fill="none"><path d="M5 12l4 4L19 7" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-            <span class="chk-txt"><span class="chk-name">CCM</span><span class="chk-sub">Chronic Care Management</span></span>
+            <span class="chk-txt"><span class="chk-name">CCM / PCM</span><span class="chk-sub">Care Management</span></span>
           </label>
         </div>
         <div class="grp-note">Each enrolled program reflects 40 minutes of care per patient per month. Enrolling both stacks RPM and CCM reimbursement.</div>
@@ -256,6 +258,8 @@ a{color:inherit}
           <div class="out-box-n" id="pppy">$2,004</div>
           <div class="out-box-l">Per Enrolled Patient / Year</div>
         </div>
+
+        <div class="disclaimer">Projections are estimates based on stated assumptions and do not guarantee results. Figures are illustrative, for demonstration only.</div>
 
       </div>
     </div>
